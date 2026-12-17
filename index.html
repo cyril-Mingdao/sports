@@ -746,7 +746,7 @@ d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenc
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《運動叫啥名》", "img": ["handout-1.webp?v=f1454c10", "handout-2.webp?v=97548f4a", "handout-3.webp?v=f9d6c257", "handout-4.webp?v=39cefe33", "handout-5.webp?v=e8c92e2a"], "pdf": "handout.pdf?v=13308aed", "name": "詹宗龍-運動叫啥名-學思達講義(小組).pdf", "wide": true}], LINKS = [];
+  const DOCS = [{"tab": "講義(小組)", "title": "學思達講義(小組)《運動叫啥名》", "img": ["handout-1.webp?v=f1454c10", "handout-2.webp?v=97548f4a", "handout-3.webp?v=f9d6c257", "handout-4.webp?v=39cefe33", "handout-5.webp?v=e8c92e2a"], "pdf": "handout.pdf?v=13308aed", "name": "詹宗龍-運動叫啥名-學思達講義(小組).pdf", "wide": true}, {"tab": "講義(個人)", "title": "學思達講義(個人)《運動叫啥名》", "img": ["handout-personal-1.webp?v=dae75551", "handout-personal-2.webp?v=e4c61bc0"], "pdf": "handout-personal.pdf?v=bb51e31a", "name": "詹宗龍-運動叫啥名-學思達講義(個人).pdf", "wide": true}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
